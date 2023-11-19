@@ -17,15 +17,15 @@
 **Step 3:**
     **Run the following commands to set up db**
 
-    cd src
+    cd app
     python3
-    >>>from recommenderapp import app, db
+    >>>from src import app, db
     >>>with app.app_context():
     >>>     db.create_all()
     >>>exit()
 
 **Step 4:**
-    **Run the following command in the terminal(Inside src)**
+    **Run the following command in the terminal(Inside app)**
 
     python run.py
     
