@@ -1,0 +1,37 @@
+# Steps for setting up the repository and running the web app
+
+**Step 1:**
+  **Git Clone the Repository** 
+  
+    git clone https://github.com/tanmaypardeshi/PopcornPicks.git
+    
+  (OR) Download the .zip file on your local machine from the following link
+  
+    https://github.com/tanmaypardeshi/PopcornPicks
+
+**Step 2:**
+   **Install the required packages by running the following command in the terminal** 
+   
+    pip install -r requirements.txt
+    
+**Step 3:**
+    **Run the following commands to set up db**
+
+    cd src
+    python3
+    >>>from recommenderapp import app, db
+    >>>     db.create_all()
+    >>>exit()
+
+**Step 4:**
+    **Run the following command in the terminal**
+
+    cd src/recommenderapp
+    python run.py
+    
+**Step 5:**
+    **Open the URL in your browser:**  
+
+      http://127.0.0.1:8000/
+
+**NOTE: For the email notifier feature - create a new gmail account, replace the sender_email variable with the new email and sender_password variable with its password (2 factor authentication) in the utils.py file (function: send_email_to_user(recipient_email, categorized_data)).**
