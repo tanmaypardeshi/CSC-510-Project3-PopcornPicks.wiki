@@ -20,13 +20,13 @@
     cd src
     python3
     >>>from recommenderapp import app, db
+    >>>with app.app_context():
     >>>     db.create_all()
     >>>exit()
 
 **Step 4:**
-    **Run the following command in the terminal**
+    **Run the following command in the terminal(Inside src)**
 
-    cd src/recommenderapp
     python run.py
     
 **Step 5:**
