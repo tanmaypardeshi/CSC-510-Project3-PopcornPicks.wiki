@@ -24,7 +24,7 @@ Users are now ready to grab their popcorn, kick back, and enjoy the show. 🎉
 
 ---
 
-## [Script.js](https://github.com/tanmay/PopcornPicks/blob/master/app/src/static/js/script.js)
+## [Script.js](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/static/js/script.js)
 
 Script.js, the conductor of the orchestra! This JavaScript file keeps things moving, making sure your website performs its movie-magic smoothly.
 
@@ -32,7 +32,7 @@ With a bit of code wizardry, it handles user interactions, animations, and ensur
 
 ---
 
-## [Stylesheet.css](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/static/stylesheet.css)
+## [Stylesheet.css](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/static/css/stylesheet.css)
 
 Stylesheet.css, the fashion designer for your website! This file makes sure your website looks as stylish as a Hollywood star on the red carpet.
 
