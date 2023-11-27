@@ -16,11 +16,9 @@
 **Step 3:**
     **Create a `.env` file with your TMDB API Key**
      
-     ```
      # .env
      TMDB_API_KEY=YOUR_TMDB_API_KEY
-     ```
-
+     
 **Step 4:**
     **Run the following commands to set up db**
 
