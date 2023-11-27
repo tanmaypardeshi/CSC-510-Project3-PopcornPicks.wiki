@@ -11,14 +11,14 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
   align="right"
 />
 
-**"PopcornPicks: Your personalized movie guide!**
+**PopcornPicks: Your personalized movie guide!**
 
 - **Efficient:** Lightning-fast recommendations for movie buffs! 🚀
 - **Adaptable:** Tailor the recommendations to your taste.
 - **Accessible:** Works across all platforms and shells.
 - **Insightful:** Get movie insights at a glance.
 - **Comprehensive:** Includes the ability to review and chat about your favorite movies.
-- **Simple:** Easy installation and setup – start discovering great movies in no time!"
+- **Simple:** Easy installation and setup – start discovering great movies in no time!
 - **Robust:** Build your own account where you can store all the movies you've seen.
  
 ## System architecture
