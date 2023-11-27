@@ -5,6 +5,9 @@
 ### landing_page()
 **Renders to the landing page of the web-app**
 
+### login()
+**Renders to the login page of the web-app. Also checks to see if the input username and password match a real user's. If so, the function will log the user in and send them to the movie search page. If the username or password is invalid, this function will re-render the login page with an error message.  **
+
 ### search_page()
 **Render to the search page of the web-app**
 
