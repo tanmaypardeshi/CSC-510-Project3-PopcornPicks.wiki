@@ -18,11 +18,7 @@
     **Run the following commands to set up db**
 
     cd app
-    python3
-    >>>from src import app, db
-    >>>with app.app_context():
-    >>>     db.create_all()
-    >>>exit()
+    python init_db.py
 
 **Step 4:**
     **Run the following command in the terminal(Inside app)**
