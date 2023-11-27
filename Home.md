@@ -20,7 +20,6 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
 - **Comprehensive:** Includes the ability to review and chat about your favorite movies.
 - **Simple:** Easy installation and setup – start discovering great movies in no time!"
 - **Robust:** Build your own account where you can store all the movies you've seen.
-- 
  
 ## System architecture
 ![System architecture](https://github.com/adipai/PopcornPicks/blob/master/asset/system_architecture.svg)
