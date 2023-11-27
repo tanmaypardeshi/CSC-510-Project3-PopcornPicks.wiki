@@ -1,6 +1,6 @@
 # Functions Description of the backend
 
-## [app.py](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/app.py)
+## [routes.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/routes.py)
 
 ### landing_page()
 **Renders to the landing page of the web-app**
