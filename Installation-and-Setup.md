@@ -14,8 +14,8 @@
    
     pip install -r requirements.txt
 
-**Step 3: **
-    ** Get a TMDB API KEY **
+**Step 3:**
+    **Get a TMDB API KEY**
     
     To get an API from TMDB:
     *Signup to your [TMDB account](https://www.themoviedb.org/signup)
@@ -24,24 +24,24 @@
     *Register an API key.
     *Agree to the terms of use and fill in the required information.
 
-**Step 3:**
+**Step 4:**
     **Create a `.env` file with your TMDB API Key**
      
      # .env
      TMDB_API_KEY=YOUR_TMDB_API_KEY
      
-**Step 4:**
+**Step 5:**
     **Run the following commands to set up db**
 
     cd app
     python init_db.py
 
-**Step 5:**
+**Step 6:**
     **Run the following command in the terminal(Inside app)**
 
     python run.py
     
-**Step 6:**
+**Step 7:**
     **Open the URL in your browser:**  
 
       http://127.0.0.1:8000/
