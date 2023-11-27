@@ -22,4 +22,4 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
 - **Robust:** Build your own account where you can store all the movies you've seen.
  
 ## System architecture
-![System architecture](https://github.com/adipai/PopcornPicks/blob/master/asset/SystemArch.png)
+![System architecture](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/SystemArch.png)
