@@ -18,21 +18,12 @@
     **Get a TMDB API KEY**
     
     To get an API from TMDB:
-    *Signup to your [TMDB account](https://www.themoviedb.org/signup)
-    *Under the Account icon, click Settings.
-    *On the API page, click on the link under the Request an API Key section.
-    *Register an API key.
-    *Agree to the terms of use and fill in the required information.
+    * Signup to your [TMDB account](https://www.themoviedb.org/signup)
+    * Under the Account icon, click Settings.
+    * On the API page, click on the link under the Request an API Key section.
+    * Register an API key.
+    * Agree to the terms of use and fill in the required information.
     
-    To get an API from TMDB:
-<ul>
-    <li>Signup to your <a href="https://www.themoviedb.org/signup" style="text-decoration:none; color: inherit;">TMDB account</a></li>
-    <li>Under the Account icon, click Settings.</li>
-    <li>On the API page, click on the link under the Request an API Key section.</li>
-    <li>Register an API key.</li>
-    <li>Agree to the terms of use and fill in the required information.</li>
-</ul>
-
 **Step 4:**
     **Create a `.env` file with your TMDB API Key**
      
