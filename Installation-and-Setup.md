@@ -31,7 +31,7 @@
      TMDB_API_KEY=YOUR_TMDB_API_KEY
      
 **Step 5:**
-    **Run the following commands to set up db**
+    **Run the following commands to set up the database**
 
     cd app
     python init_db.py
