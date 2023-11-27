@@ -13,19 +13,25 @@
    **Install the required packages by running the following command in the terminal** 
    
     pip install -r requirements.txt
-    
 **Step 3:**
+    **Create a `.env` file with your TMDB API Key
+     ```
+     # .env
+     TMDB_API_KEY=YOUR_TMDB_API_KEY
+     ```
+
+**Step 4:**
     **Run the following commands to set up db**
 
     cd app
     python init_db.py
 
-**Step 4:**
+**Step 5:**
     **Run the following command in the terminal(Inside app)**
 
     python run.py
     
-**Step 5:**
+**Step 6:**
     **Open the URL in your browser:**  
 
       http://127.0.0.1:8000/
