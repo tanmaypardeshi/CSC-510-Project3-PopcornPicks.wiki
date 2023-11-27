@@ -15,6 +15,8 @@
     pip install -r requirements.txt
 **Step 3:**
     **Create a `.env` file with your TMDB API Key**
+     
+
      ```
      # .env
      TMDB_API_KEY=YOUR_TMDB_API_KEY
