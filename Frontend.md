@@ -6,7 +6,7 @@ This template sets the stage for what's to come, the info on contributors and it
 
 ---
 
-## [Search Page](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/templates/search_page.html)
+## [Search Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/search_page.html)
 
 The Search Page, where movie dreams come true! Imagine this as your movie-loving detective's office, equipped with a magnifying glass to help users find their cinematic gems.
 
