@@ -13,6 +13,17 @@
    **Install the required packages by running the following command in the terminal** 
    
     pip install -r requirements.txt
+
+**Step 3: **
+    ** Get a TMDB API KEY **
+    
+    To get an API from TMDB:
+    *Signup to your [TMDB account](https://www.themoviedb.org/signup)
+    *Under the Account icon, click Settings.
+    *On the API page, click on the link under the Request an API Key section.
+    *Register an API key.
+    *Agree to the terms of use and fill in the required information.
+
 **Step 3:**
     **Create a `.env` file with your TMDB API Key**
      
