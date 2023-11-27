@@ -18,7 +18,7 @@
 **Prints a message out on the server side showing that a user has connected. The "data" parameter is just a string that says 'Connection Successful'**
 
 ### broadcast_message(data)
-**Takes a chat message sent by a user, and broadcasts it to all clients on the chat room page. The "data" parameter is a dictionary that holds both the senders username and the message being sent ie {'username':{some username}
+**Takes a chat message sent by a user, and broadcasts it to all clients on the chat room page. The "data" parameter is a dictionary that holds both the sender's username and the message being sent ie {'username':{some username}, 'msg':{string message}}.**
 
 ### search_page()
 **Render to the search page of the web-app**
