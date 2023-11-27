@@ -6,7 +6,7 @@ This template sets the stage for what's to come, the info on contributors and it
 
 ---
 
-## [Search Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/search_page.html)
+## [Search Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/search.html)
 
 The Search Page, where movie dreams come true! Imagine this as your movie-loving detective's office, equipped with a magnifying glass to help users find their cinematic gems.
 
@@ -14,7 +14,7 @@ Whether you're hunting for action-packed blockbusters, heartwarming rom-coms, or
 
 ---
 
-## [Success!](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/templates/success.html)
+## [Success!](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/success.html)
 
 Success! The moment users find the movie they've been looking for. This page is like the end credits of a fantastic film, complete with the feeling of satisfaction.
 
@@ -24,7 +24,7 @@ Users are now ready to grab their popcorn, kick back, and enjoy the show. 🎉
 
 ---
 
-## [Script.js](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/static/script.js)
+## [Script.js](https://github.com/tanmay/PopcornPicks/blob/master/app/src/static/js/script.js)
 
 Script.js, the conductor of the orchestra! This JavaScript file keeps things moving, making sure your website performs its movie-magic smoothly.
 
