@@ -1,4 +1,4 @@
-## [The Landing Page](https://github.com/adipai/PopcornPicks/blob/master/src/recommenderapp/templates/landing_page.html)
+## [The Landing Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/landing_page.html)
 
 Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
 
