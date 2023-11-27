@@ -6,7 +6,7 @@ PopcornPicks is more than just a movie recommender system; it's a gateway to a w
 ## Introduction
 
 <img
-  src="https://media.giphy.com/media/l1J9GIXk9w7OYsd5S/giphy.gif"
+  src="https://media.giphy.com/media/nOwG55u1jGOiTAqKqU/giphy.gif"
   width="40%"
   align="right"
 />
