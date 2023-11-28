@@ -55,6 +55,12 @@ Interested in what your fellow moviegoers think about your favorite movie? Well,
 
 Discover reel magic on our New Movie Page! 🎥✨ Catch a glimpse of the latest and upcoming releases, stay in the know, and be the first to mark your calendar for the hottest movies in town! 📆🍿 Ready to embark on a cinematic journey? Explore the buzz now! 🚀🌟
 
+
+
+## [All CSS Stylesheets](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/static/css)
+
+Newly added stylesheets include chat.css, login.css, movie.css, profile.css, and signup.css. All of these style sheets work to make their respective HTML pages look niceeee!
+
 ---
 
 # Older Version's Frontend
