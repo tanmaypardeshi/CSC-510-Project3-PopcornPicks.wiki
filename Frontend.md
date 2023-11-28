@@ -24,6 +24,11 @@ Bored with watching movies in isolation? Well, we've got the perfect solution fo
 
 Make sure you have an account ready for you need one to chat with your friends on the web app!
 
+
+## [chat.js](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/static/js/chat.js)
+
+The chat room javascript file is what allows the chat room to communicate back and forth with the server. In other words, it what allows users to send messages over the server to all the other users in the chat room! 
+
 ![Chat Room](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/ChatRoom.png)
 
 ---
