@@ -1,3 +1,27 @@
+## [The Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/login.html)
+
+Time to log in to your account! This is the page you will need to go to to enter your account. For, without an account, how will you be able to remember what movies you've been recommended, what 
+
+This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+
+---
+
+## [The Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/signup.html)
+
+Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
+
+This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+
+---
+
+## [The Chat Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/chat_page.html)
+
+Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
+
+This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+
+---
+
 ## [The Landing Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/landing_page.html)
 
 Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
