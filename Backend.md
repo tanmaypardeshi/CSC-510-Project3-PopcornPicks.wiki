@@ -5,6 +5,8 @@
 ### login()
 **Renders to the login page of the web-app. Also checks to see if the input username and password match a real user's. If so, the function will log the user in and send them to the movie search page. If the username or password is invalid, this function will re-render the login page with an error message.**
 
+![Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/login.gif)
+
 ### signup()
 **Renders to the signup page of the web app. Also checks to see if the user inputted already exists. If so, the function will re-render the signup page and give an error message letting the user know. If the new user signup is valid, then the user will be signed in and the the search page will be rendered.**
 
