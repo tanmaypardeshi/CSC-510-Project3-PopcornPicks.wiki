@@ -24,7 +24,8 @@
 **This function puts together all the reviews the logged-in user has made and renders those reviews on their profile page.**
 
 ### post_review()
-**Posts a review linked to the current user to the database. If the movie doesn't exist in the current movie data 
+**Posts a review linked to the current user to the database. If the movie doesn't exist in the current movie database, this function will actually add the new movie to the database!**
+
 ### landing_page()
 **Renders to the landing page of the web-app**
 
