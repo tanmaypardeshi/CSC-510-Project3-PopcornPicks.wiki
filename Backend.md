@@ -42,11 +42,17 @@
 ### fetch_poster_url(imdb_id)
 **Fetch the poster URL for a movie from The Movie Database (TMDB) API**
 
+![Move Poster](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/movie_poster.gif)
+
 ### movie_page()
 **Renders the movie page with all the movie reviews in the web app database.**
 
+![Movies Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/movies-list.gif)
+
 ### new_movies()
 **Watch the cinema of tomorrow! 🚀🎬 Explore the latest and upcoming movie titles in a glance on our New Movie Page. Dive into the reel excitement and stay ahead in the movie game! 🌟🍿**
+
+![New Movies Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/new_movies.gif)
 
 ---
 
