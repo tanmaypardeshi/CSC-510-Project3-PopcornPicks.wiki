@@ -27,8 +27,10 @@
 **Posts a review linked to the current user to the database. If the movie doesn't exist in the current movie database, this function will actually add the new movie to the database!**
 
 ### get_poster_url()
+**Retrieve the poster URL for the recommended movie based on IMDb ID**
 
 ### fetch_poster_url(imdb_id)
+**Fetch the poster URL for a movie from The Movie Database (TMDB) API**
 
 ### movie_page()
 **Renders the movie page with all the movie reviews in the web app database.**
