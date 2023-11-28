@@ -1,4 +1,4 @@
-# Functions Description of the backend
+# Newly Added Backend Functions
 
 ## [routes.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/routes.py)
 
