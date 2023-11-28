@@ -15,17 +15,17 @@
     pip install -r requirements.txt
 
 **Step 3:**
-    **Get a TMDB API KEY**
+    **Get a TMDB API KEY** : [Click here for the TMDB Website](https://www.themoviedb.org/signup)
     
     To get an API from TMDB:
-    * Signup to your [TMDB account](https://www.themoviedb.org/signup)
+    * Signup to your https://www.themoviedb.org/signup
     * Under the Account icon, click Settings.
     * On the API page, click on the link under the Request an API Key section.
     * Register an API key.
     * Agree to the terms of use and fill in the required information.
     
 **Step 4:**
-    **Create a `.env` file with your TMDB API Key**
+    **Create a `.env` file with your TMDB API Key. Note that the .env file must be in the src folder.**
      
      # .env
      TMDB_API_KEY=YOUR_TMDB_API_KEY
@@ -45,5 +45,3 @@
     **Open the URL in your browser:**  
 
       http://127.0.0.1:8000/
-
-**NOTE: For the email notifier feature - create a new gmail account, replace the sender_email variable with the new email and sender_password variable with its password (2 factor authentication) in the utils.py file (function: send_email_to_user(recipient_email, categorized_data)).**
