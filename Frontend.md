@@ -23,6 +23,18 @@ Make sure you have an account ready for you need one to chat with your friends o
 
 ---
 
+## [The Profile Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/profile.html)
+
+Forgot what email you used to sign up for your Popcorn Picks account? No worries, just check your profile page, it has all your user information. It even remembers and displays all of your past reviews!
+
+---
+
+## [The Movie Review Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/movie.html)
+
+Interested in what your fellow moviegoers think about your favorite movie? Well, you are in luck! Popcorn Picks has a movie review page that is perfect for this exact situation. Go check out the page to see what other reviewers have to say!
+ 
+---
+
 # Older Version's Frontend
 
 ## [The Landing Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/landing_page.html)
