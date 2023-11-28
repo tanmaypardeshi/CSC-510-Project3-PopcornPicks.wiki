@@ -1,5 +1,14 @@
 _**Below we describe different test-case files that we have written for checking the working of PopcornPicks!**_
 
+# New Tests
+
+# [test_chat.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/test/chat.py)
+
+These tests build a test client that tests whether the chat functions in routes.py work correctly or not. 
+
+---
+
+# Old Tests
 # [test_predict.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/test/test_predict.py)
 
 Here test cases are written to check if the recommendations made by PopcornPicks are of good quality. <br/>
