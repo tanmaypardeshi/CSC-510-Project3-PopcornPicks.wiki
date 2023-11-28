@@ -1,5 +1,11 @@
 # Newly Added Frontend
 
+## [The Layout Template](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/shared/layout.html)
+
+The layout HTML template reduces redundancies, and allows all HTML pages added to the web app to start from a similar point!
+
+---
+
 ## [The Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/login.html)
 
 Time to log in to your account! This is the page you will need to go to to enter your account. For, without an account, how will you be able to remember what movies you've been recommended?
