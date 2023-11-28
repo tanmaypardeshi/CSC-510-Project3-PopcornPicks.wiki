@@ -1,24 +1,23 @@
 ## [The Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/login.html)
 
-Time to log in to your account! This is the page you will need to go to to enter your account. For, without an account, how will you be able to remember what movies you've been recommended, what 
+Time to log in to your account! This is the page you will need to go to to enter your account. For, without an account, how will you be able to remember what movies you've been recommended?
 
-This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+This page is essential to the usage of the web app, as logging in is what will allow you to chat with other users, post reviews, and keep a database of what movies you've been recommended. 
 
 ---
 
 ## [The Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/signup.html)
 
-Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
+Of course, there is no use for a login page without a signup page. This page will be your first stop on your movie-going journey as it is here where you will sign up with us for an account. 
 
-This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
 
 ---
 
 ## [The Chat Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/chat_page.html)
 
-Ah, the Landing Page! This is where the magic begins, where users take their first steps into the world of PopcornPicks. It's like the red carpet of your website - without the flashbulbs and paparazzi. 
+Bored with watching movies in isolation? Well, we've got the perfect solution for you! Head to the chat page where you can live chat with other users about all the latest and greatest movies. 
 
-This template sets the stage for what's to come, the info on contributors and it better be good because the popcorn is popping, and the audience is waiting. 🍿
+Make sure you have an account ready for you need one to chat with your friends on the web app!
 
 ---
 
