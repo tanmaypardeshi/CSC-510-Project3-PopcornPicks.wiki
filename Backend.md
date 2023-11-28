@@ -36,7 +36,12 @@
 **Renders the movie page with all the movie reviews in the web app database.**
 
 ---
-## [routes.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/models.py)
+
+## [models.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/models.py)
+
+### load_user()
+**Returns the current user.**
+
 ---
 
 
