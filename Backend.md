@@ -26,6 +26,10 @@
 ### post_review()
 **Posts a review linked to the current user to the database. If the movie doesn't exist in the current movie database, this function will actually add the new movie to the database!**
 
+### get_poster_url()
+
+### fetch_poster_url(imdb_id)
+
 ### movie_page()
 **Renders the movie page with all the movie reviews in the web app database.**
 
