@@ -1,0 +1,2 @@
+### new_movie_page()
+**Watch the cinema of tomorrow! 🚀🎬 Explore the latest and upcoming movie titles in a glance on our New Movie Page. Dive into the reel excitement and stay ahead in the movie game! 🌟🍿**
