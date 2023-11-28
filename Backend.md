@@ -10,11 +10,15 @@
 ### signup()
 **Renders to the signup page of the web app. Also checks to see if the user inputted already exists. If so, the function will re-render the signup page and give an error message letting the user know. If the new user signup is valid, then the user will be signed in and the the search page will be rendered.**
 
+![Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/signup.gif)
+
 ### logout()
 **Logs the current user out.**
 
 ### chat_page()
 **Renders the chat room page.**
+
+![Chat Room Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/ChatRoom.gif)
 
 ### show_connection(data)
 **Prints a message out on the server side showing that a user has connected. The "data" parameter is just a string that says 'Connection Successful'**
@@ -25,8 +29,12 @@
 ### profile_page()
 **This function puts together all the reviews the logged-in user has made and renders those reviews on their profile page.**
 
+![Profile Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/profile.gif)
+
 ### post_review()
 **Posts a review linked to the current user to the database. If the movie doesn't exist in the current movie database, this function will actually add the new movie to the database!**
+
+![Review Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/review.gif)
 
 ### get_poster_url()
 **Retrieve the poster URL for the recommended movie based on IMDb ID**
