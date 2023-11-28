@@ -6,12 +6,15 @@ Time to log in to your account! This is the page you will need to go to to enter
 
 This page is essential to the usage of the web app, as logging in is what will allow you to chat with other users, post reviews, and keep a database of what movies you've been recommended. 
 
+![Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/Login.png)
+
 ---
 
 ## [The Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/signup.html)
 
 Of course, there is no use for a login page without a signup page. This page will be your first stop on your movie-going journey as it is here where you will sign up with us for an account. 
 
+![Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/signup.png)
 
 ---
 
@@ -20,6 +23,8 @@ Of course, there is no use for a login page without a signup page. This page wil
 Bored with watching movies in isolation? Well, we've got the perfect solution for you! Head to the chat page where you can live chat with other users about all the latest and greatest movies. 
 
 Make sure you have an account ready for you need one to chat with your friends on the web app!
+
+![Chat Room](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/ChatRoom.png)
 
 ---
 
