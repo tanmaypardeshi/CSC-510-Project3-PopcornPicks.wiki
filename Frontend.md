@@ -20,7 +20,7 @@ This page is essential to the usage of the web app, as logging in is what will a
 
 Of course, there is no use for a login page without a signup page. This page will be your first stop on your movie-going journey as it is here where you will sign up with us for an account. 
 
-![Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/signup.png)
+![Signup Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/asset/Signup.png)
 
 ---
 
