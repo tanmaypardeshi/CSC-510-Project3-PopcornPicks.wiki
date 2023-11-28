@@ -35,6 +35,9 @@
 ### movie_page()
 **Renders the movie page with all the movie reviews in the web app database.**
 
+### new_movies()
+**Watch the cinema of tomorrow! 🚀🎬 Explore the latest and upcoming movie titles in a glance on our New Movie Page. Dive into the reel excitement and stay ahead in the movie game! 🌟🍿**
+
 ---
 
 ## [models.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/models.py)
