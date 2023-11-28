@@ -1,3 +1,5 @@
+#Newly Added Frontend
+
 ## [The Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/login.html)
 
 Time to log in to your account! This is the page you will need to go to to enter your account. For, without an account, how will you be able to remember what movies you've been recommended?
