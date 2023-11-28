@@ -2,7 +2,7 @@ _**Below we describe different test-case files that we have written for checking
 
 # New Tests
 
-# [test_chat.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/test/chat.py)
+# [test_chat.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/test/test_chat.py)
 
 These tests build a test client that tests whether the chat functions in routes.py work correctly or not. 
 
