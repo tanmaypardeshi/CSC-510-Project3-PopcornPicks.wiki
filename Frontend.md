@@ -1,4 +1,4 @@
-#Newly Added Frontend
+# Newly Added Frontend
 
 ## [The Login Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/login.html)
 
