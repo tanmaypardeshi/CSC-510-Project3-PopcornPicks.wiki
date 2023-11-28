@@ -40,6 +40,12 @@ Interested in what your fellow moviegoers think about your favorite movie? Well,
  
 ---
 
+## [The New Movie Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/new_movies.html)
+
+Discover reel magic on our New Movie Page! 🎥✨ Catch a glimpse of the latest and upcoming releases, stay in the know, and be the first to mark your calendar for the hottest movies in town! 📆🍿 Ready to embark on a cinematic journey? Explore the buzz now! 🚀🌟
+
+---
+
 # Older Version's Frontend
 
 ## [The Landing Page](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/templates/landing_page.html)
