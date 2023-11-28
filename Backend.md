@@ -28,7 +28,8 @@
 
 ### movie_page()
 **Renders the movie page with all the movie reviews in the web app database.**
- 
+
+# Older Version Backend Functions
 ### landing_page()
 **Renders to the landing page of the web-app**
 
