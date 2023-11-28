@@ -8,6 +8,9 @@
 ### signup()
 **Renders to the signup page of the web app. Also checks to see if the user inputted already exists. If so, the function will re-render the signup page and give an error message letting the user know. If the new user signup is valid, then the user will be signed in and the the search page will be rendered.**
 
+### logout()
+**Logs the current user out.**
+
 ### chat_page()
 **Renders the chat room page.**
 
