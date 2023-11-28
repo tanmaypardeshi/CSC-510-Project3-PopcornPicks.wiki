@@ -2,9 +2,6 @@
 
 ## [routes.py](https://github.com/tanmaypardeshi/PopcornPicks/blob/master/app/src/routes.py)
 
-### landing_page()
-**Renders to the landing page of the web-app**
-
 ### login()
 **Renders to the login page of the web-app. Also checks to see if the input username and password match a real user's. If so, the function will log the user in and send them to the movie search page. If the username or password is invalid, this function will re-render the login page with an error message.**
 
@@ -19,6 +16,13 @@
 
 ### broadcast_message(data)
 **Takes a chat message sent by a user, and broadcasts it to all clients on the chat room page. The "data" parameter is a dictionary that holds both the sender's username and the message being sent ie {'username':{some username}, 'msg':{string message}}.**
+
+### profile_page()
+**This function puts together all the reviews the logged-in user has made and renders those reviews on their profile page.**
+
+
+### landing_page()
+**Renders to the landing page of the web-app**
 
 ### search_page()
 **Render to the search page of the web-app**
